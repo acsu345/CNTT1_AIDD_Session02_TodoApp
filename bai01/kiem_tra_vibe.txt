@@ -1,0 +1,30 @@
+Kiểm repo lab Session 02 - repo: d:\AI DRIVEN\SS2\bai01\todo-vibe
+  Đạt       Thư mục là một repo git
+  Đạt       Có ít nhất 5 commit (đang có 7)
+  Đạt       Commit đầu tiên có trước lần giao việc đầu: chưa có tệp .js nào
+  Đạt       Commit đầu tiên có HOP_DONG.md, NHAT_KY.md, .gitignore
+  Đạt       Có commit "Lần 0", "Lần 1", "Lần 2", "Lần 3" theo đúng thứ tự, sau commit đầu
+  Đạt       Commit "Lần 0" đã có todo.js ở thư mục gốc
+  Đạt       `git status` sạch: mọi thay đổi đã commit
+  Đạt       HOP_DONG.md ở commit cuối giống bản phát
+  Đạt       todos.json (dữ liệu) không nằm trong commit
+  Đạt       Không dùng gói npm ngoài (package.json không có dependencies, mã chỉ require mô-đun có sẵn của Node)
+  Đạt       Test lần 0 ở commit cuối: 8/8 qua
+  Đạt       Test lần 1 ở commit cuối: 4/4 qua
+  Đạt       Test lần 2 ở commit cuối: 7/7 qua
+  Đạt       Test lần 3 ở commit cuối: 6/6 qua
+  Đạt       Có NHAT_KY.md ở commit cuối
+  Đạt       Bảng nhật ký có ít nhất 4 dòng đã điền (đang có 4)
+  Đạt       Mỗi lần giao việc 0, 1, 2, 3 có ít nhất một dòng nhật ký
+  Đạt       Cột "Xử lý" của mọi dòng bắt đầu bằng Giữ, Sửa hoặc Quay lui
+  Đạt       Cột "Bằng chứng" của mọi dòng có lệnh đã chạy (trong dấu backtick)
+  Đạt       Mỗi lần giao việc có ít nhất một bằng chứng là lần chạy bộ test (chay.js)
+  Đạt       Bảng số liệu điền đủ 4 lần (đang có 4)
+Kết quả: 21/21 mục đạt.
+Thông tin thêm (không tính vào số mục):
+  9694223 "Lần 0: app Todo theo hợp đồng": 1 tệp đổi (todo.js)
+  0c56918 "Lần 1: lệnh rename": 1 tệp đổi (todo.js)
+  2173001 "Lần 2: hạn của việc": 1 tệp đổi (todo.js)
+  3c3741e "Lần 3: lệnh delete": 1 tệp đổi (todo.js)
+  9b92879 "Nhật ký: điền đủ 4 lần": 1 tệp đổi (NHAT_KY.md)
+  f161ce7 "Nhat ky: them bang chung chay.js moi lan": 1 tệp đổi (NHAT_KY.md)
